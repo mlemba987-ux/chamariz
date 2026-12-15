@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante e Bar Chamariz — Menongue",
+  "description": "Experiência gastronómica e bar contemporâneo em Menongue, Província do Cubango, Angola. Onde o sabor chama por você.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
